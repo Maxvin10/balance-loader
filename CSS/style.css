@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(100, 97, 97);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 600px;
+    
+}
+
+button{
+    margin-top: 20px;
+    height: 30px;
+    width: 80px;
+    border-color: aquamarine;
+    border: solid 2px;
+    background-color: aquamarine;
+    border-radius: 10px;
+}
+
+h1{
+    margin-top: 20px;
+    font-size: 30px;
+    color: rgb(79, 40, 79);
+}
+h1:hover{
+    margin-top: 20px;
+    font-size: 35px;
+    color: rgb(13, 1, 13);
+}
+
+div.box{
+    background-color: yellowgreen;
+    width: 500px;
+    padding: 10px;
+    margin-top: 200px;
+    border-radius: 20px;
+}
+
+.clickme {
+    margin-top: 20px;
+    height: 40px;
+    width: 100px;
+    border-color: aquamarine;
+    border: solid 2px;
+    background-color: aquamarine;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.textinput {
+    margin-top: 20px;
+    height: 30px;
+    width: 300px;
+    border-color: aquamarine;
+    border: solid 2px;
+    border-radius: 10px;
+    font-size: 20px;
+
+}
+
+.btn-3 {
+    margin-top: 20px;
+    height: 40px;
+    width: 120px;
+    border-color: aquamarine;
+    border: solid 2px;
+    background-color: aquamarine;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.btn-5 {
+    margin-top: 20px;
+    height: 40px;
+    width: 120px;
+    border-color: aquamarine;
+    border: solid 2px;
+    background-color: aquamarine;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.btn-7 {
+    margin-top: 20px;
+    height: 40px;
+    width: 120px;
+    border-color: aquamarine;
+    border: solid 2px;
+    background-color: aquamarine;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.btn-9 {
+    margin-top: 20px;
+    height: 40px;
+    width: 120px;
+    border-color: aquamarine;
+    border: solid 2px;
+    background-color: aquamarine;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.btns {
+    display: flex;
+    gap: 10px;
+}
