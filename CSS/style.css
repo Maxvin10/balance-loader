@@ -8,6 +8,12 @@ body{
     background-color: rgb(100, 97, 97);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin-left: 600px;
+    background: radial-gradient(circle at center,
+        #0a0f2b 0%,
+        #091338 30%,
+        #050b26 60%,
+        #000000 100%);
+    font-family: 'Poppins', sans-serif;
     
 }
 
@@ -26,18 +32,20 @@ h1{
     font-size: 30px;
     color: rgb(79, 40, 79);
 }
-h1:hover{
-    margin-top: 20px;
-    font-size: 35px;
-    color: rgb(13, 1, 13);
-}
-
 div.box{
-    background-color: yellowgreen;
     width: 500px;
     padding: 10px;
     margin-top: 200px;
     border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(25px);
+    border: 1px solid rgba(255, 255, 255, 0.15);rgba(255, 255, 255, 0.08);
+
+    box-shadow: 0 0 40px rgba(0, 153, 255, 0.35),
+                0 0 80px rgba(0, 255, 255, 0.2);
+
+    text-align: center;
+    animation: fadeIn 1s ease forwards;
 }
 
 .clickme {
@@ -109,4 +117,9 @@ div.box{
 .btns {
     display: flex;
     gap: 10px;
+}
+
+
+.addserver {
+    color: aqua;
 }
